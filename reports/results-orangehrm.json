@@ -1,0 +1,206 @@
+{
+  "project": "orangehrm",
+  "generatedAt": "2026-12-01T22:03:50.414Z",
+  "results": [
+    {
+      "id": "TC_01_Login_ValidCredentials",
+      "status": "Pass",
+      "actual": "Login succeeded; Dashboard page displayed.",
+      "durationMs": 13218,
+      "retries": 0,
+      "file": "tests/auth.spec.ts"
+    },
+    {
+      "id": "TC_03_Dashboard_WidgetsDisplayed",
+      "status": "Pass",
+      "actual": "Dashboard shows 14 widget(s).",
+      "durationMs": 13252,
+      "retries": 0,
+      "file": "tests/navigation.spec.ts"
+    },
+    {
+      "id": "TC_02_Logout_Success",
+      "status": "Pass",
+      "actual": "User logged out; redirected to the Login page.",
+      "durationMs": 9951,
+      "retries": 0,
+      "file": "tests/auth.spec.ts"
+    },
+    {
+      "id": "TC_04_Navigation_PIMModule",
+      "status": "Pass",
+      "actual": "PIM module opened; Employee List displayed.",
+      "durationMs": 10101,
+      "retries": 0,
+      "file": "tests/navigation.spec.ts"
+    },
+    {
+      "id": "TC_05_Navigation_AdminModule",
+      "status": "Pass",
+      "actual": "Admin module opened; System Users list displayed.",
+      "durationMs": 7822,
+      "retries": 0,
+      "file": "tests/navigation.spec.ts"
+    },
+    {
+      "id": "TC_10_MyInfo_PersonalDetails",
+      "status": "Pass",
+      "actual": "My Info opened; Personal Details form displayed.",
+      "durationMs": 9374,
+      "retries": 0,
+      "file": "tests/navigation.spec.ts"
+    },
+    {
+      "id": "TC_06_PIM_AddEmployee_ValidData",
+      "status": "Pass",
+      "actual": "Employee saved; \"Successfully Saved\" toast shown and Personal Details page opened.",
+      "durationMs": 14410,
+      "retries": 0,
+      "file": "tests/pim-admin.spec.ts"
+    },
+    {
+      "id": "TC_07_PIM_SearchEmployee_ByName",
+      "status": "Pass",
+      "actual": "Employee list returned 1 record(s) matching \"Testeruqnwi\".",
+      "durationMs": 14184,
+      "retries": 0,
+      "file": "tests/pim-admin.spec.ts"
+    },
+    {
+      "id": "TC_08_Admin_SearchUser_ByUsername",
+      "status": "Pass",
+      "actual": "System Users list returned 5 record(s) for \"Admin\".",
+      "durationMs": 9858,
+      "retries": 0,
+      "file": "tests/pim-admin.spec.ts"
+    },
+    {
+      "id": "TC_09_ForgotPassword_ValidUsername",
+      "status": "Fail",
+      "actual": "Failure: Error: expect(locator).toBeVisible() failed | Locator:  getByText('Reset Password link sent successfully') | Expected: visible",
+      "durationMs": 57415,
+      "retries": 1,
+      "file": "tests/auth.spec.ts"
+    },
+    {
+      "id": "TC_17_PIM_AddEmployee_EmptyFirstName",
+      "status": "Pass",
+      "actual": "Validation shown: Required",
+      "durationMs": 10908,
+      "retries": 0,
+      "file": "tests/pim-admin.spec.ts"
+    },
+    {
+      "id": "TC_18_PIM_AddEmployee_EmptyLastName",
+      "status": "Pass",
+      "actual": "Validation shown: Required",
+      "durationMs": 9060,
+      "retries": 0,
+      "file": "tests/pim-admin.spec.ts"
+    },
+    {
+      "id": "TC_19_PIM_SearchEmployee_NoRecords",
+      "status": "Pass",
+      "actual": "\"No Records Found\" message displayed.",
+      "durationMs": 8340,
+      "retries": 0,
+      "file": "tests/pim-admin.spec.ts"
+    },
+    {
+      "id": "TC_21_BVA_FirstName_1Char_Valid",
+      "status": "Pass",
+      "actual": "1-character first name (minimum) accepted; employee saved.",
+      "durationMs": 12347,
+      "retries": 0,
+      "file": "tests/pim-admin.spec.ts"
+    },
+    {
+      "id": "TC_22_BVA_FirstName_30Chars_Valid",
+      "status": "Pass",
+      "actual": "30-character first name (maximum) accepted; employee saved.",
+      "durationMs": 14091,
+      "retries": 0,
+      "file": "tests/pim-admin.spec.ts"
+    },
+    {
+      "id": "TC_23_BVA_FirstName_31Chars_Invalid",
+      "status": "Pass",
+      "actual": "31-character first name rejected: Should not exceed 30 characters",
+      "durationMs": 9740,
+      "retries": 0,
+      "file": "tests/pim-admin.spec.ts"
+    },
+    {
+      "id": "TC_11_Login_InvalidPassword",
+      "status": "Pass",
+      "actual": "Invalid credentials",
+      "durationMs": 7473,
+      "retries": 0,
+      "file": "tests/auth.spec.ts"
+    },
+    {
+      "id": "TC_12_Login_InvalidUsername",
+      "status": "Pass",
+      "actual": "Invalid credentials",
+      "durationMs": 7293,
+      "retries": 0,
+      "file": "tests/auth.spec.ts"
+    },
+    {
+      "id": "TC_24_BVA_EmployeeId_10Chars_Valid",
+      "status": "Pass",
+      "actual": "10-character Employee Id (maximum) accepted; employee saved.",
+      "durationMs": 13617,
+      "retries": 0,
+      "file": "tests/pim-admin.spec.ts"
+    },
+    {
+      "id": "TC_13_Login_EmptyCredentials",
+      "status": "Pass",
+      "actual": "Field errors shown: Required | Required",
+      "durationMs": 4764,
+      "retries": 0,
+      "file": "tests/auth.spec.ts"
+    },
+    {
+      "id": "TC_14_Login_EmptyUsername",
+      "status": "Pass",
+      "actual": "Field error shown: Required",
+      "durationMs": 6550,
+      "retries": 0,
+      "file": "tests/auth.spec.ts"
+    },
+    {
+      "id": "TC_25_BVA_EmployeeId_11Chars_Invalid",
+      "status": "Pass",
+      "actual": "11-character Employee Id rejected: Should not exceed 10 characters",
+      "durationMs": 9887,
+      "retries": 0,
+      "file": "tests/pim-admin.spec.ts"
+    },
+    {
+      "id": "TC_15_Login_EmptyPassword",
+      "status": "Pass",
+      "actual": "Field error shown: Required",
+      "durationMs": 6667,
+      "retries": 0,
+      "file": "tests/auth.spec.ts"
+    },
+    {
+      "id": "TC_16_Login_SQLInjectionAttempt",
+      "status": "Pass",
+      "actual": "Invalid credentials (no access granted).",
+      "durationMs": 7223,
+      "retries": 0,
+      "file": "tests/auth.spec.ts"
+    },
+    {
+      "id": "TC_20_ForgotPassword_EmptyUsername",
+      "status": "Pass",
+      "actual": "Field error shown: Required",
+      "durationMs": 6273,
+      "retries": 0,
+      "file": "tests/auth.spec.ts"
+    }
+  ]
+}

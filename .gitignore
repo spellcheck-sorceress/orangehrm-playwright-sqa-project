@@ -1,0 +1,6 @@
+node_modules/
+# Raw per-failure artifacts (large trace files) are not committed.
+# reports/html/ and reports/results-*.json ARE committed: they are the evidence of the test execution.
+reports/artifacts/
+test-results/
+playwright-report/

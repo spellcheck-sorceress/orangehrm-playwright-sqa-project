@@ -1,0 +1,38 @@
+{
+  "login": {
+    "wrongPassword": "WrongPass@999",
+    "wrongUsername": "NotAUser123",
+    "sqlInjection": "' OR '1'='1"
+  },
+  "employee": {
+    "firstName": "Auto",
+    "lastNamePrefix": "Tester",
+    "noMatchName": "Zzzqqxx Nomatch"
+  },
+  "adminUser": {
+    "searchUsername": "Admin"
+  },
+  "menu": {
+    "pim": "PIM",
+    "admin": "Admin",
+    "myInfo": "My Info"
+  },
+  "pageTitles": {
+    "dashboard": "Dashboard",
+    "pim": "PIM"
+  },
+  "bva": {
+    "fillChar": "A",
+    "firstName": { "min": 1, "max": 30, "overMax": 31 },
+    "employeeId": { "max": 10, "overMax": 11 }
+  },
+  "messages": {
+    "invalidCredentials": "Invalid credentials",
+    "required": "Required",
+    "noRecords": "No Records Found",
+    "nameMax": "Should not exceed 30 characters",
+    "idMax": "Should not exceed 10 characters",
+    "saved": "Successfully Saved",
+    "resetLinkSent": "Reset Password link sent successfully"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "playwright-testing-project",
+  "version": "1.0.0",
+  "description": "Manual test cases and Playwright (TypeScript, Page Object Model) automation for the OrangeHRM open-source demo - SQA course project",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report reports/html",
+    "typecheck": "tsc --noEmit",
+    "excel:build": "node scripts/build-excel.js",
+    "excel:update": "node scripts/update-excel.js",
+    "setup": "playwright install chromium"
+  },
+  "keywords": ["playwright", "typescript", "page-object-model", "sqa", "orangehrm"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}
